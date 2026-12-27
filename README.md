@@ -145,4 +145,4 @@ OGE-Fashion distinguishes source-derived facts, project modelling choices, synth
 
 ## Licence
 
-No repository-wide software licence has been selected. Until one is added, standard copyright applies to original repository code and documentation. Third-party dataset, annotation, image and metadata terms remain separate; consult the source-specific register before reuse.
+Original software, validation scripts and benchmark code in this repository are released under the [MIT License](LICENSE). The OGE-Fashion ontology ([`ontology/oge-fashion-v0.1.ttl`](ontology/oge-fashion-v0.1.ttl)), which incorporates source-aligned taxonomy terms from Fashionpedia (Jia et al., ECCV 2020), is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with attribution. Third-party dataset, annotation, image and metadata terms remain separate; consult the [source-specific register](research/dataset-register.md) before reuse.
