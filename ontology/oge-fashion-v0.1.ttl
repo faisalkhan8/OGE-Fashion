@@ -14,7 +14,7 @@
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:description "Includes source-aligned taxonomy terms from Fashionpedia (Jia et al., ECCV 2020), used with attribution under official CC BY 4.0 terms for the ontology and annotations."@en ;
     dcterms:created "2026-11-15"^^xsd:date ;
-    rdfs:comment "Preliminary research ontology for fashion and makeup recommendation. The proposed w3id namespace is not yet registered or asserted to be resolvable. This file is a structural starting point and has not yet passed reasoner validation."@en ;
+    rdfs:comment "Preliminary research ontology for fashion and makeup recommendation. The proposed w3id namespace is not yet registered or asserted to be resolvable. Logical consistency is checked in CI with HermiT via Owlready2."@en ;
     rdfs:comment "No universal beauty, face-shape, or style rules are encoded. Compatibility assertions require explicit evidence, context, and method provenance."@en .
 
 ### Core entities
